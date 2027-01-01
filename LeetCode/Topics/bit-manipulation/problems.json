@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T13:40:54.115Z",
+  "updatedAt": "2027-01-01T13:41:45.957Z",
   "problems": [
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "LeetCode/0029-divide-two-integers/",
+      "readmePath": "LeetCode/0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0029-divide-two-integers.cpp",
+          "path": "LeetCode/0029-divide-two-integers/0029-divide-two-integers.cpp",
+          "sha": "ac0d6f949cfbd29167f63cfdb108f086ad5e0c25",
+          "lastSyncedAt": "2027-01-01T13:41:45.957Z"
+        }
+      ]
+    },
     {
       "frontendId": "136",
       "title": "Single Number",
