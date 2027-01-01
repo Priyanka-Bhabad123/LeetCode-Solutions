@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2027-01-01T13:45:46.900Z",
+  "updatedAt": "2027-01-01T13:45:57.159Z",
   "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "LeetCode/0021-merge-two-sorted-lists/",
+      "readmePath": "LeetCode/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0021-merge-two-sorted-lists.cpp",
+          "path": "LeetCode/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp",
+          "sha": "596c61624aa3dd70eedf52e90d7ee7699c78147a",
+          "lastSyncedAt": "2027-01-01T13:45:57.159Z"
+        }
+      ]
+    },
     {
       "frontendId": "24",
       "title": "Swap Nodes in Pairs",
