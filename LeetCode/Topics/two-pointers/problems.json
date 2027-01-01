@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T13:45:00.137Z",
+  "updatedAt": "2027-01-01T13:45:29.902Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "LeetCode/0075-sort-colors/0075-sort-colors.cpp",
           "sha": "6d1c6ad708467e94944414e06eee80b8a2d8d30d",
           "lastSyncedAt": "2027-01-01T13:39:17.379Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "82",
+      "title": "Remove Duplicates from Sorted List II",
+      "slug": "remove-duplicates-from-sorted-list-ii",
+      "problemName": "0082-remove-duplicates-from-sorted-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+      "folderPath": "LeetCode/0082-remove-duplicates-from-sorted-list-ii/",
+      "readmePath": "LeetCode/0082-remove-duplicates-from-sorted-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0082-remove-duplicates-from-sorted-list-ii.cpp",
+          "path": "LeetCode/0082-remove-duplicates-from-sorted-list-ii/0082-remove-duplicates-from-sorted-list-ii.cpp",
+          "sha": "13c2bdfa62d453c343a24bc7cc5ba72c06304a72",
+          "lastSyncedAt": "2027-01-01T13:45:29.902Z"
         }
       ]
     },
