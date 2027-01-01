@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T13:43:11.762Z",
+  "updatedAt": "2027-01-01T13:43:43.969Z",
   "problems": [
     {
       "frontendId": "4",
@@ -84,6 +84,26 @@
           "path": "LeetCode/0069-sqrtx/0069-sqrtx.cpp",
           "sha": "01288449801745d59c56d676abe9ed34d270fa30",
           "lastSyncedAt": "2027-01-01T13:39:37.139Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "problemName": "0153-find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "folderPath": "LeetCode/0153-find-minimum-in-rotated-sorted-array/",
+      "readmePath": "LeetCode/0153-find-minimum-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0153-find-minimum-in-rotated-sorted-array.cpp",
+          "path": "LeetCode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp",
+          "sha": "d28e18308c5bb7853754aa3c677a3f669421e738",
+          "lastSyncedAt": "2027-01-01T13:43:43.969Z"
         }
       ]
     },
