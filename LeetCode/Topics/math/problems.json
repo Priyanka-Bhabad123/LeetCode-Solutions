@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:54:22.781Z",
+  "updatedAt": "2027-01-01T13:55:10.580Z",
   "problems": [
     {
       "frontendId": "2",
@@ -124,6 +124,26 @@
           "path": "LeetCode/0029-divide-two-integers/0029-divide-two-integers.cpp",
           "sha": "ac0d6f949cfbd29167f63cfdb108f086ad5e0c25",
           "lastSyncedAt": "2027-01-01T13:41:45.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "LeetCode/0066-plus-one/",
+      "readmePath": "LeetCode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0066-plus-one.cpp",
+          "path": "LeetCode/0066-plus-one/0066-plus-one.cpp",
+          "sha": "5bd61e52a075ce870566fb36f2f26155c0639583",
+          "lastSyncedAt": "2027-01-01T13:55:10.580Z"
         }
       ]
     },
