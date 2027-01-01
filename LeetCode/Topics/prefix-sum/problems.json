@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:50:57.458Z",
+  "updatedAt": "2027-01-01T13:51:12.644Z",
   "problems": [
     {
       "frontendId": "525",
@@ -204,6 +204,26 @@
           "path": "LeetCode/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.cpp",
           "sha": "5704284202767f1413fb13ed6a05e4b434f7258d",
           "lastSyncedAt": "2027-01-01T13:49:10.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3427",
+      "title": "Sum of Variable Length Subarrays",
+      "slug": "sum-of-variable-length-subarrays",
+      "problemName": "3427-sum-of-variable-length-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-variable-length-subarrays/",
+      "folderPath": "LeetCode/3427-sum-of-variable-length-subarrays/",
+      "readmePath": "LeetCode/3427-sum-of-variable-length-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3427-sum-of-variable-length-subarrays.cpp",
+          "path": "LeetCode/3427-sum-of-variable-length-subarrays/3427-sum-of-variable-length-subarrays.cpp",
+          "sha": "219546ee15c3782e496e82cfea306453a4b6a159",
+          "lastSyncedAt": "2027-01-01T13:51:12.644Z"
         }
       ]
     },
