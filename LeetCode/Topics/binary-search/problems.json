@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2027-01-01T13:39:37.139Z",
+  "problems": [
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "LeetCode/0069-sqrtx/",
+      "readmePath": "LeetCode/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0069-sqrtx.cpp",
+          "path": "LeetCode/0069-sqrtx/0069-sqrtx.cpp",
+          "sha": "01288449801745d59c56d676abe9ed34d270fa30",
+          "lastSyncedAt": "2027-01-01T13:39:37.139Z"
+        }
+      ]
+    }
+  ]
+}
