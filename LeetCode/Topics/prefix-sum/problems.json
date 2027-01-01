@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:49:35.876Z",
+  "updatedAt": "2027-01-01T13:49:44.853Z",
   "problems": [
     {
       "frontendId": "1991",
@@ -24,6 +24,26 @@
           "path": "LeetCode/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.cpp",
           "sha": "b4d569416174539a5269e6ca881336f28a48fce6",
           "lastSyncedAt": "2027-01-01T13:48:47.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "LeetCode/2485-find-the-pivot-integer/",
+      "readmePath": "LeetCode/2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2485-find-the-pivot-integer.cpp",
+          "path": "LeetCode/2485-find-the-pivot-integer/2485-find-the-pivot-integer.cpp",
+          "sha": "80c1ac76f217c0b617008e3cc83ec5a22fd68c55",
+          "lastSyncedAt": "2027-01-01T13:49:44.853Z"
         }
       ]
     },
