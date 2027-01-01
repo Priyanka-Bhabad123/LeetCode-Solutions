@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2027-01-01T13:38:22.982Z",
+  "updatedAt": "2027-01-01T13:46:27.180Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0020-valid-parentheses/0020-valid-parentheses.cpp",
           "sha": "cb2333f1eda8faae4b8892699909c55301c98a1e",
           "lastSyncedAt": "2027-01-01T13:38:22.982Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "LeetCode/0022-generate-parentheses/",
+      "readmePath": "LeetCode/0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0022-generate-parentheses.cpp",
+          "path": "LeetCode/0022-generate-parentheses/0022-generate-parentheses.cpp",
+          "sha": "f2f67cf620bc7e950c4b9c585b3b6ff5c9d8daed",
+          "lastSyncedAt": "2027-01-01T13:46:27.180Z"
         }
       ]
     }
