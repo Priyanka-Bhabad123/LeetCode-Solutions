@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T13:52:56.408Z",
+  "updatedAt": "2027-01-01T13:54:52.172Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp",
           "sha": "7db9e8ba8bdad5ed79a818fa027c781cc0d440db",
           "lastSyncedAt": "2027-01-01T13:42:48.073Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "LeetCode/0008-string-to-integer-atoi/",
+      "readmePath": "LeetCode/0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0008-string-to-integer-atoi.cpp",
+          "path": "LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.cpp",
+          "sha": "d7111f0c496345f203751e1a0e88186dc0a1c000",
+          "lastSyncedAt": "2027-01-01T13:54:52.172Z"
         }
       ]
     },
