@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T13:42:35.273Z",
+  "updatedAt": "2027-01-01T13:43:31.862Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.cpp",
           "sha": "b2e403d0e32e9914921dea06c13d487304fc95b9",
           "lastSyncedAt": "2027-01-01T13:42:35.273Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "LeetCode/0160-intersection-of-two-linked-lists/",
+      "readmePath": "LeetCode/0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0160-intersection-of-two-linked-lists.cpp",
+          "path": "LeetCode/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.cpp",
+          "sha": "f44c465080403f6de895a59860ca52ea3024d79a",
+          "lastSyncedAt": "2027-01-01T13:43:31.862Z"
         }
       ]
     },
