@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T13:47:53.231Z",
+  "updatedAt": "2027-01-01T13:52:56.408Z",
   "problems": [
     {
       "frontendId": "29",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0136-single-number/0136-single-number.cpp",
           "sha": "a049ece24ceb4790da890547cb49df30aa7e1494",
           "lastSyncedAt": "2027-01-01T13:40:54.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "LeetCode/0389-find-the-difference/",
+      "readmePath": "LeetCode/0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0389-find-the-difference.cpp",
+          "path": "LeetCode/0389-find-the-difference/0389-find-the-difference.cpp",
+          "sha": "1ebac82710e592f9e5411a1d2c797f301db597d8",
+          "lastSyncedAt": "2027-01-01T13:52:56.408Z"
         }
       ]
     }
