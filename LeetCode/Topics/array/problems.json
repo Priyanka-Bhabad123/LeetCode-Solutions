@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:37:41.017Z",
+  "updatedAt": "2027-01-01T13:37:59.833Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0229-majority-element-ii/0229-majority-element-ii.cpp",
           "sha": "8974a2ff2a758f8a324f05a840fe12857bfe1a96",
           "lastSyncedAt": "2027-01-01T13:36:48.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "LeetCode/0977-squares-of-a-sorted-array/",
+      "readmePath": "LeetCode/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0977-squares-of-a-sorted-array.cpp",
+          "path": "LeetCode/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
+          "sha": "5c8b168c2ee9d0617bf326c91e6c1084fa4199c9",
+          "lastSyncedAt": "2027-01-01T13:37:59.833Z"
         }
       ]
     }
