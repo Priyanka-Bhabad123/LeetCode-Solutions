@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:49:44.853Z",
+  "updatedAt": "2027-01-01T13:50:06.370Z",
   "problems": [
     {
       "frontendId": "2",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1154-day-of-the-year/1154-day-of-the-year.cpp",
           "sha": "7fbd70aac1d56ea7f89450c6b64f993c78b2a57f",
           "lastSyncedAt": "2027-01-01T13:37:49.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1588",
+      "title": "Sum of All Odd Length Subarrays",
+      "slug": "sum-of-all-odd-length-subarrays",
+      "problemName": "1588-sum-of-all-odd-length-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/",
+      "folderPath": "LeetCode/1588-sum-of-all-odd-length-subarrays/",
+      "readmePath": "LeetCode/1588-sum-of-all-odd-length-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1588-sum-of-all-odd-length-subarrays.cpp",
+          "path": "LeetCode/1588-sum-of-all-odd-length-subarrays/1588-sum-of-all-odd-length-subarrays.cpp",
+          "sha": "a41ee5933ea271a6ac96db09cf01cf8d8efc799b",
+          "lastSyncedAt": "2027-01-01T13:50:06.370Z"
         }
       ]
     },
