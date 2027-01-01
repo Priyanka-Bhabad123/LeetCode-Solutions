@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2027-01-01T13:52:33.600Z",
+  "updatedAt": "2027-01-01T13:52:46.618Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "c3cfcbadb2fb32722ed495ca6f92419e47b443b7",
           "lastSyncedAt": "2027-01-01T13:43:53.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "LeetCode/0643-maximum-average-subarray-i/",
+      "readmePath": "LeetCode/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0643-maximum-average-subarray-i.cpp",
+          "path": "LeetCode/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.cpp",
+          "sha": "3c026e4703c29d8aaf5663384d116ce468c18e2d",
+          "lastSyncedAt": "2027-01-01T13:52:46.618Z"
         }
       ]
     },
