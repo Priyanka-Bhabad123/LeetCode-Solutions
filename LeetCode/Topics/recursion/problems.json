@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2027-01-01T13:45:57.159Z",
+  "updatedAt": "2027-01-01T13:46:14.543Z",
   "problems": [
+    {
+      "frontendId": "2",
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "problemName": "0002-add-two-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+      "folderPath": "LeetCode/0002-add-two-numbers/",
+      "readmePath": "LeetCode/0002-add-two-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0002-add-two-numbers.cpp",
+          "path": "LeetCode/0002-add-two-numbers/0002-add-two-numbers.cpp",
+          "sha": "dc81bb1c24fd7f4a77939726b868756174a11257",
+          "lastSyncedAt": "2027-01-01T13:46:14.543Z"
+        }
+      ]
+    },
     {
       "frontendId": "21",
       "title": "Merge Two Sorted Lists",
