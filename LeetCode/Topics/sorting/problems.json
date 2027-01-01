@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T13:36:48.137Z",
+  "updatedAt": "2027-01-01T13:37:13.143Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "LeetCode/0169-majority-element/",
+      "readmePath": "LeetCode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "LeetCode/0169-majority-element/0169-majority-element.cpp",
+          "sha": "1075b5fe76e3702f4e9596f49daa3e507e7ff051",
+          "lastSyncedAt": "2027-01-01T13:37:13.143Z"
+        }
+      ]
+    },
     {
       "frontendId": "229",
       "title": "Majority Element II",
