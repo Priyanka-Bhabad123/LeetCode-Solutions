@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T13:41:13.041Z",
+  "updatedAt": "2027-01-01T13:43:11.762Z",
   "problems": [
+    {
+      "frontendId": "4",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "problemName": "0004-median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "folderPath": "LeetCode/0004-median-of-two-sorted-arrays/",
+      "readmePath": "LeetCode/0004-median-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0004-median-of-two-sorted-arrays.cpp",
+          "path": "LeetCode/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.cpp",
+          "sha": "6b017ff2142c75bc5eddbcdf77dad4c07b347342",
+          "lastSyncedAt": "2027-01-01T13:43:11.762Z"
+        }
+      ]
+    },
     {
       "frontendId": "34",
       "title": "Find First and Last Position of Element in Sorted Array",
