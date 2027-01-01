@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T13:55:21.937Z",
+  "updatedAt": "2027-01-01T13:58:24.109Z",
   "problems": [
     {
       "frontendId": "15",
@@ -163,7 +163,7 @@
           "filename": "0229-majority-element-ii.cpp",
           "path": "LeetCode/0229-majority-element-ii/0229-majority-element-ii.cpp",
           "sha": "8974a2ff2a758f8a324f05a840fe12857bfe1a96",
-          "lastSyncedAt": "2027-01-01T13:36:48.137Z"
+          "lastSyncedAt": "2027-01-01T13:58:24.109Z"
         }
       ]
     },
