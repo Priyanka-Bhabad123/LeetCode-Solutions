@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:50:06.370Z",
+  "updatedAt": "2027-01-01T13:50:17.553Z",
   "problems": [
+    {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "problemName": "0525-contiguous-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/contiguous-array/",
+      "folderPath": "LeetCode/0525-contiguous-array/",
+      "readmePath": "LeetCode/0525-contiguous-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0525-contiguous-array.cpp",
+          "path": "LeetCode/0525-contiguous-array/0525-contiguous-array.cpp",
+          "sha": "1731455aae2db7e08ec788081187f62c4c921461",
+          "lastSyncedAt": "2027-01-01T13:50:17.553Z"
+        }
+      ]
+    },
     {
       "frontendId": "1588",
       "title": "Sum of All Odd Length Subarrays",
