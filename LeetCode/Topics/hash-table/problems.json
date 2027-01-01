@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T13:46:59.864Z",
+  "updatedAt": "2027-01-01T13:47:12.504Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "faeec6e59b024aa2d2fe4af3e8a9d65f7b0c9d63",
           "lastSyncedAt": "2027-01-01T13:38:10.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "697",
+      "title": "Degree of an Array",
+      "slug": "degree-of-an-array",
+      "problemName": "0697-degree-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/degree-of-an-array/",
+      "folderPath": "LeetCode/0697-degree-of-an-array/",
+      "readmePath": "LeetCode/0697-degree-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0697-degree-of-an-array.cpp",
+          "path": "LeetCode/0697-degree-of-an-array/0697-degree-of-an-array.cpp",
+          "sha": "4ad5f32d1b91737a865b25cc5e79010f236d5a3e",
+          "lastSyncedAt": "2027-01-01T13:47:12.504Z"
         }
       ]
     }
