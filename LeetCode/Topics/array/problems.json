@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:50:17.553Z",
+  "updatedAt": "2027-01-01T13:50:30.838Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "LeetCode/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "5c8b168c2ee9d0617bf326c91e6c1084fa4199c9",
           "lastSyncedAt": "2027-01-01T13:37:59.833Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "LeetCode/1480-running-sum-of-1d-array/",
+      "readmePath": "LeetCode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1480-running-sum-of-1d-array.cpp",
+          "path": "LeetCode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.cpp",
+          "sha": "e97ae973ac5ac58ddde3f0ef9421db07846fea3a",
+          "lastSyncedAt": "2027-01-01T13:50:30.838Z"
         }
       ]
     },
