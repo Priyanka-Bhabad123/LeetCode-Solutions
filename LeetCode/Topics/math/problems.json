@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:49:24.245Z",
+  "updatedAt": "2027-01-01T13:49:44.853Z",
   "problems": [
     {
       "frontendId": "2",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1154-day-of-the-year/1154-day-of-the-year.cpp",
           "sha": "7fbd70aac1d56ea7f89450c6b64f993c78b2a57f",
           "lastSyncedAt": "2027-01-01T13:37:49.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "LeetCode/2485-find-the-pivot-integer/",
+      "readmePath": "LeetCode/2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2485-find-the-pivot-integer.cpp",
+          "path": "LeetCode/2485-find-the-pivot-integer/2485-find-the-pivot-integer.cpp",
+          "sha": "80c1ac76f217c0b617008e3cc83ec5a22fd68c55",
+          "lastSyncedAt": "2027-01-01T13:49:44.853Z"
         }
       ]
     },
