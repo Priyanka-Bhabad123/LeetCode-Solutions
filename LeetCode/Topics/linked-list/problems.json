@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2027-01-01T13:45:15.525Z",
+  "updatedAt": "2027-01-01T13:45:22.878Z",
   "problems": [
+    {
+      "frontendId": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "problemName": "0083-remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+      "folderPath": "LeetCode/0083-remove-duplicates-from-sorted-list/",
+      "readmePath": "LeetCode/0083-remove-duplicates-from-sorted-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0083-remove-duplicates-from-sorted-list.cpp",
+          "path": "LeetCode/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.cpp",
+          "sha": "a689b520ed9eccef59f368c962e586f223936339",
+          "lastSyncedAt": "2027-01-01T13:45:22.878Z"
+        }
+      ]
+    },
     {
       "frontendId": "92",
       "title": "Reverse Linked List II",
