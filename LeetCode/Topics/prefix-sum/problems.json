@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:49:24.245Z",
+  "updatedAt": "2027-01-01T13:49:35.876Z",
   "problems": [
     {
       "frontendId": "1991",
@@ -24,6 +24,26 @@
           "path": "LeetCode/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.cpp",
           "sha": "b4d569416174539a5269e6ca881336f28a48fce6",
           "lastSyncedAt": "2027-01-01T13:48:47.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "LeetCode/2574-left-and-right-sum-differences/",
+      "readmePath": "LeetCode/2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2574-left-and-right-sum-differences.cpp",
+          "path": "LeetCode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.cpp",
+          "sha": "880ce8c360536e447f8aa4c3b39163f3d29db535",
+          "lastSyncedAt": "2027-01-01T13:49:35.876Z"
         }
       ]
     },
