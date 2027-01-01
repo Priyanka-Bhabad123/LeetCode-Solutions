@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T13:46:05.025Z",
+  "updatedAt": "2027-01-01T13:46:45.681Z",
   "problems": [
     {
       "frontendId": "5",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0015-3sum/0015-3sum.cpp",
           "sha": "d5c7041346f7fe990e1ce9fbe64e91d7bdac4772",
           "lastSyncedAt": "2027-01-01T13:38:38.698Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "problemName": "0018-4sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+      "folderPath": "LeetCode/0018-4sum/",
+      "readmePath": "LeetCode/0018-4sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0018-4sum.cpp",
+          "path": "LeetCode/0018-4sum/0018-4sum.cpp",
+          "sha": "3133c6b933df78b89dce596ed38a072079f53736",
+          "lastSyncedAt": "2027-01-01T13:46:45.681Z"
         }
       ]
     },
