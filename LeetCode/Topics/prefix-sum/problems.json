@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:49:55.062Z",
+  "updatedAt": "2027-01-01T13:50:06.370Z",
   "problems": [
+    {
+      "frontendId": "1588",
+      "title": "Sum of All Odd Length Subarrays",
+      "slug": "sum-of-all-odd-length-subarrays",
+      "problemName": "1588-sum-of-all-odd-length-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/",
+      "folderPath": "LeetCode/1588-sum-of-all-odd-length-subarrays/",
+      "readmePath": "LeetCode/1588-sum-of-all-odd-length-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1588-sum-of-all-odd-length-subarrays.cpp",
+          "path": "LeetCode/1588-sum-of-all-odd-length-subarrays/1588-sum-of-all-odd-length-subarrays.cpp",
+          "sha": "a41ee5933ea271a6ac96db09cf01cf8d8efc799b",
+          "lastSyncedAt": "2027-01-01T13:50:06.370Z"
+        }
+      ]
+    },
     {
       "frontendId": "1732",
       "title": "Find the Highest Altitude",
