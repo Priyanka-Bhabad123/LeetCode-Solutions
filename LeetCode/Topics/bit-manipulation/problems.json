@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2027-01-01T13:40:54.115Z",
+  "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "LeetCode/0136-single-number/",
+      "readmePath": "LeetCode/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0136-single-number.cpp",
+          "path": "LeetCode/0136-single-number/0136-single-number.cpp",
+          "sha": "a049ece24ceb4790da890547cb49df30aa7e1494",
+          "lastSyncedAt": "2027-01-01T13:40:54.115Z"
+        }
+      ]
+    }
+  ]
+}
