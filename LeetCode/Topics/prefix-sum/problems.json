@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:49:10.853Z",
+  "updatedAt": "2027-01-01T13:49:24.245Z",
   "problems": [
     {
       "frontendId": "1991",
@@ -44,6 +44,26 @@
           "path": "LeetCode/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.cpp",
           "sha": "5704284202767f1413fb13ed6a05e4b434f7258d",
           "lastSyncedAt": "2027-01-01T13:49:10.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3432",
+      "title": "Count Partitions with Even Sum Difference",
+      "slug": "count-partitions-with-even-sum-difference",
+      "problemName": "3432-count-partitions-with-even-sum-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-partitions-with-even-sum-difference/",
+      "folderPath": "LeetCode/3432-count-partitions-with-even-sum-difference/",
+      "readmePath": "LeetCode/3432-count-partitions-with-even-sum-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3432-count-partitions-with-even-sum-difference.cpp",
+          "path": "LeetCode/3432-count-partitions-with-even-sum-difference/3432-count-partitions-with-even-sum-difference.cpp",
+          "sha": "6c8a0cc54f76e468470981213e93da72996d0316",
+          "lastSyncedAt": "2027-01-01T13:49:24.245Z"
         }
       ]
     }
