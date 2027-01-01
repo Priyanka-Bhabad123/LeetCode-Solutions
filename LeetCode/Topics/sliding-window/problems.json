@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2027-01-01T13:49:10.853Z",
+  "updatedAt": "2027-01-01T13:52:33.600Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "c3cfcbadb2fb32722ed495ca6f92419e47b443b7",
           "lastSyncedAt": "2027-01-01T13:43:53.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1984",
+      "title": "Minimum Difference Between Highest and Lowest of K Scores",
+      "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+      "problemName": "1984-minimum-difference-between-highest-and-lowest-of-k-scores",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "folderPath": "LeetCode/1984-minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "readmePath": "LeetCode/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1984-minimum-difference-between-highest-and-lowest-of-k-scores.cpp",
+          "path": "LeetCode/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.cpp",
+          "sha": "5f6ab78def57f54a93a15901c1686dd666836e2c",
+          "lastSyncedAt": "2027-01-01T13:52:33.600Z"
         }
       ]
     },
