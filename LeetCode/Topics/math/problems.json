@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:37:32.153Z",
+  "updatedAt": "2027-01-01T13:37:49.308Z",
   "problems": [
     {
       "frontendId": "7",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0007-reverse-integer/0007-reverse-integer.cpp",
           "sha": "c520f45122bbc62d04f608ab1b0cdaf76f8f4db4",
           "lastSyncedAt": "2027-01-01T13:37:32.153Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1154",
+      "title": "Day of the Year",
+      "slug": "day-of-the-year",
+      "problemName": "1154-day-of-the-year",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/day-of-the-year/",
+      "folderPath": "LeetCode/1154-day-of-the-year/",
+      "readmePath": "LeetCode/1154-day-of-the-year/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1154-day-of-the-year.cpp",
+          "path": "LeetCode/1154-day-of-the-year/1154-day-of-the-year.cpp",
+          "sha": "7fbd70aac1d56ea7f89450c6b64f993c78b2a57f",
+          "lastSyncedAt": "2027-01-01T13:37:49.308Z"
         }
       ]
     }
