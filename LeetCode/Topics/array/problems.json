@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:55:10.580Z",
+  "updatedAt": "2027-01-01T13:55:21.937Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "LeetCode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "2438bb2bb64a963aea72e88e797b30a505b089fc",
           "lastSyncedAt": "2027-01-01T13:47:34.707Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "LeetCode/0414-third-maximum-number/",
+      "readmePath": "LeetCode/0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0414-third-maximum-number.cpp",
+          "path": "LeetCode/0414-third-maximum-number/0414-third-maximum-number.cpp",
+          "sha": "a55289a2fb0c58b1f8490be84bcbc2deeef92d50",
+          "lastSyncedAt": "2027-01-01T13:55:21.937Z"
         }
       ]
     },
