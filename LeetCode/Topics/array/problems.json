@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:51:51.998Z",
+  "updatedAt": "2027-01-01T13:52:01.998Z",
   "problems": [
     {
       "frontendId": "1",
@@ -784,6 +784,26 @@
           "path": "LeetCode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.cpp",
           "sha": "880ce8c360536e447f8aa4c3b39163f3d29db535",
           "lastSyncedAt": "2027-01-01T13:49:35.876Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3194",
+      "title": "Minimum Average of Smallest and Largest Elements",
+      "slug": "minimum-average-of-smallest-and-largest-elements",
+      "problemName": "3194-minimum-average-of-smallest-and-largest-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/",
+      "folderPath": "LeetCode/3194-minimum-average-of-smallest-and-largest-elements/",
+      "readmePath": "LeetCode/3194-minimum-average-of-smallest-and-largest-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3194-minimum-average-of-smallest-and-largest-elements.cpp",
+          "path": "LeetCode/3194-minimum-average-of-smallest-and-largest-elements/3194-minimum-average-of-smallest-and-largest-elements.cpp",
+          "sha": "28809c0204915d748a6b23f13cabbc6b4b713410",
+          "lastSyncedAt": "2027-01-01T13:52:01.998Z"
         }
       ]
     },
