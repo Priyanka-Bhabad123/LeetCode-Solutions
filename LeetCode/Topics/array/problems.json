@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:37:59.833Z",
+  "updatedAt": "2027-01-01T13:38:38.698Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0001-two-sum/0001-two-sum.cpp",
           "sha": "8032f00e21a21844b8747fd2e1ccf3da67c859c1",
           "lastSyncedAt": "2027-01-01T13:37:41.017Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "LeetCode/0015-3sum/",
+      "readmePath": "LeetCode/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0015-3sum.cpp",
+          "path": "LeetCode/0015-3sum/0015-3sum.cpp",
+          "sha": "d5c7041346f7fe990e1ce9fbe64e91d7bdac4772",
+          "lastSyncedAt": "2027-01-01T13:38:38.698Z"
         }
       ]
     },
