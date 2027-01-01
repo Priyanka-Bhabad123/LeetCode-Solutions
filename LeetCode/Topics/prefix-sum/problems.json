@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:50:30.838Z",
+  "updatedAt": "2027-01-01T13:50:40.900Z",
   "problems": [
     {
       "frontendId": "525",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0525-contiguous-array/0525-contiguous-array.cpp",
           "sha": "1731455aae2db7e08ec788081187f62c4c921461",
           "lastSyncedAt": "2027-01-01T13:50:17.553Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "974",
+      "title": "Subarray Sums Divisible by K",
+      "slug": "subarray-sums-divisible-by-k",
+      "problemName": "0974-subarray-sums-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+      "folderPath": "LeetCode/0974-subarray-sums-divisible-by-k/",
+      "readmePath": "LeetCode/0974-subarray-sums-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0974-subarray-sums-divisible-by-k.cpp",
+          "path": "LeetCode/0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.cpp",
+          "sha": "b5febb1e77971018519838f6ae8d33704a380ed2",
+          "lastSyncedAt": "2027-01-01T13:50:40.900Z"
         }
       ]
     },
