@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:51:12.644Z",
+  "updatedAt": "2027-01-01T13:51:21.773Z",
   "problems": [
     {
       "frontendId": "525",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.cpp",
           "sha": "b5febb1e77971018519838f6ae8d33704a380ed2",
           "lastSyncedAt": "2027-01-01T13:50:40.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1413",
+      "title": "Minimum Value to Get Positive Step by Step Sum",
+      "slug": "minimum-value-to-get-positive-step-by-step-sum",
+      "problemName": "1413-minimum-value-to-get-positive-step-by-step-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/",
+      "folderPath": "LeetCode/1413-minimum-value-to-get-positive-step-by-step-sum/",
+      "readmePath": "LeetCode/1413-minimum-value-to-get-positive-step-by-step-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1413-minimum-value-to-get-positive-step-by-step-sum.cpp",
+          "path": "LeetCode/1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.cpp",
+          "sha": "402ff7b654a24803380dff4e8f3aa88aa26c01b5",
+          "lastSyncedAt": "2027-01-01T13:51:21.773Z"
         }
       ]
     },
