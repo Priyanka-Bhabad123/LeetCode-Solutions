@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T13:53:37.936Z",
+  "updatedAt": "2027-01-01T13:54:02.901Z",
   "problems": [
     {
       "frontendId": "15",
@@ -184,6 +184,26 @@
           "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "faeec6e59b024aa2d2fe4af3e8a9d65f7b0c9d63",
           "lastSyncedAt": "2027-01-01T13:38:10.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "LeetCode/0349-intersection-of-two-arrays/",
+      "readmePath": "LeetCode/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0349-intersection-of-two-arrays.cpp",
+          "path": "LeetCode/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
+          "sha": "f3241e3db5d6dc14023e2ff3713f3e6de5c8b3de",
+          "lastSyncedAt": "2027-01-01T13:54:02.901Z"
         }
       ]
     },
