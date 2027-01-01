@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T13:39:17.379Z",
+  "updatedAt": "2027-01-01T13:40:24.689Z",
   "problems": [
     {
       "frontendId": "15",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0015-3sum/0015-3sum.cpp",
           "sha": "d5c7041346f7fe990e1ce9fbe64e91d7bdac4772",
           "lastSyncedAt": "2027-01-01T13:38:38.698Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "LeetCode/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "LeetCode/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0026-remove-duplicates-from-sorted-array.cpp",
+          "path": "LeetCode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.cpp",
+          "sha": "e3fd0c8db382eb3add97a081acdd1b28ad4061c2",
+          "lastSyncedAt": "2027-01-01T13:40:24.689Z"
         }
       ]
     },
