@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:40:34.085Z",
+  "updatedAt": "2027-01-01T13:41:45.957Z",
   "problems": [
     {
       "frontendId": "7",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0009-palindrome-number/0009-palindrome-number.cpp",
           "sha": "1d16e180987abfabd9e294825d5ef2f575c52446",
           "lastSyncedAt": "2027-01-01T13:38:50.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "LeetCode/0029-divide-two-integers/",
+      "readmePath": "LeetCode/0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0029-divide-two-integers.cpp",
+          "path": "LeetCode/0029-divide-two-integers/0029-divide-two-integers.cpp",
+          "sha": "ac0d6f949cfbd29167f63cfdb108f086ad5e0c25",
+          "lastSyncedAt": "2027-01-01T13:41:45.957Z"
         }
       ]
     },
