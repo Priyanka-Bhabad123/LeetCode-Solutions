@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T13:39:52.037Z",
+  "updatedAt": "2027-01-01T13:40:01.504Z",
   "problems": [
     {
       "frontendId": "34",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.cpp",
           "sha": "0d6f1e096948c81e8977faade3332e4738135c76",
           "lastSyncedAt": "2027-01-01T13:39:52.037Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "LeetCode/0035-search-insert-position/",
+      "readmePath": "LeetCode/0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0035-search-insert-position.cpp",
+          "path": "LeetCode/0035-search-insert-position/0035-search-insert-position.cpp",
+          "sha": "5bfb2d112852e7b00b29c9b30b86d114e7d76425",
+          "lastSyncedAt": "2027-01-01T13:40:01.504Z"
         }
       ]
     },
