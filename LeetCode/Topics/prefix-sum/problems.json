@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2027-01-01T13:49:44.853Z",
+  "updatedAt": "2027-01-01T13:49:55.062Z",
   "problems": [
+    {
+      "frontendId": "1732",
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "problemName": "1732-find-the-highest-altitude",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude/",
+      "folderPath": "LeetCode/1732-find-the-highest-altitude/",
+      "readmePath": "LeetCode/1732-find-the-highest-altitude/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1732-find-the-highest-altitude.cpp",
+          "path": "LeetCode/1732-find-the-highest-altitude/1732-find-the-highest-altitude.cpp",
+          "sha": "593c828c3f0a2b319a9b9398ff9f746395235650",
+          "lastSyncedAt": "2027-01-01T13:49:55.062Z"
+        }
+      ]
+    },
     {
       "frontendId": "1991",
       "title": "Find the Middle Index in Array",
