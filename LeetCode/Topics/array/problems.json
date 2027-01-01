@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T13:49:55.062Z",
+  "updatedAt": "2027-01-01T13:50:06.370Z",
   "problems": [
     {
       "frontendId": "1",
@@ -524,6 +524,26 @@
           "path": "LeetCode/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "5c8b168c2ee9d0617bf326c91e6c1084fa4199c9",
           "lastSyncedAt": "2027-01-01T13:37:59.833Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1588",
+      "title": "Sum of All Odd Length Subarrays",
+      "slug": "sum-of-all-odd-length-subarrays",
+      "problemName": "1588-sum-of-all-odd-length-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/",
+      "folderPath": "LeetCode/1588-sum-of-all-odd-length-subarrays/",
+      "readmePath": "LeetCode/1588-sum-of-all-odd-length-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1588-sum-of-all-odd-length-subarrays.cpp",
+          "path": "LeetCode/1588-sum-of-all-odd-length-subarrays/1588-sum-of-all-odd-length-subarrays.cpp",
+          "sha": "a41ee5933ea271a6ac96db09cf01cf8d8efc799b",
+          "lastSyncedAt": "2027-01-01T13:50:06.370Z"
         }
       ]
     },
