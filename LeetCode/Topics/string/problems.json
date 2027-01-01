@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T13:38:10.945Z",
+  "updatedAt": "2027-01-01T13:38:22.982Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "LeetCode/0020-valid-parentheses/",
+      "readmePath": "LeetCode/0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0020-valid-parentheses.cpp",
+          "path": "LeetCode/0020-valid-parentheses/0020-valid-parentheses.cpp",
+          "sha": "cb2333f1eda8faae4b8892699909c55301c98a1e",
+          "lastSyncedAt": "2027-01-01T13:38:22.982Z"
+        }
+      ]
+    },
     {
       "frontendId": "242",
       "title": "Valid Anagram",
