@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2027-01-01T13:46:14.543Z",
+  "updatedAt": "2027-01-01T13:52:15.495Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "LeetCode/0203-remove-linked-list-elements/0203-remove-linked-list-elements.cpp",
           "sha": "7f82a2b8b19783ae0d945874581ae5caa91d7229",
           "lastSyncedAt": "2027-01-01T13:44:29.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "LeetCode/0509-fibonacci-number/",
+      "readmePath": "LeetCode/0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0509-fibonacci-number.cpp",
+          "path": "LeetCode/0509-fibonacci-number/0509-fibonacci-number.cpp",
+          "sha": "0538ee801de418623990d878448d7914ad474726",
+          "lastSyncedAt": "2027-01-01T13:52:15.495Z"
         }
       ]
     }
