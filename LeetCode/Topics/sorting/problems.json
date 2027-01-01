@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T13:52:56.408Z",
+  "updatedAt": "2027-01-01T13:53:11.728Z",
   "problems": [
     {
       "frontendId": "15",
@@ -264,6 +264,26 @@
           "path": "LeetCode/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.cpp",
           "sha": "5f6ab78def57f54a93a15901c1686dd666836e2c",
           "lastSyncedAt": "2027-01-01T13:52:33.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2784",
+      "title": "Check if Array is Good",
+      "slug": "check-if-array-is-good",
+      "problemName": "2784-check-if-array-is-good",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-good/",
+      "folderPath": "LeetCode/2784-check-if-array-is-good/",
+      "readmePath": "LeetCode/2784-check-if-array-is-good/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2784-check-if-array-is-good.cpp",
+          "path": "LeetCode/2784-check-if-array-is-good/2784-check-if-array-is-good.cpp",
+          "sha": "5c9f941ece925dbc0484cdbeeb94e0bf67b1ce35",
+          "lastSyncedAt": "2027-01-01T13:53:11.728Z"
         }
       ]
     },
