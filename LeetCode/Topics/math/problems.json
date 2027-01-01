@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T13:48:20.824Z",
+  "updatedAt": "2027-01-01T13:48:33.269Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "LeetCode/0189-rotate-array/0189-rotate-array.cpp",
           "sha": "7fb0f5c0ac513ac31d6d6e381b098afa5026f7b6",
           "lastSyncedAt": "2027-01-01T13:40:34.085Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "LeetCode/0202-happy-number/",
+      "readmePath": "LeetCode/0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0202-happy-number.cpp",
+          "path": "LeetCode/0202-happy-number/0202-happy-number.cpp",
+          "sha": "f572ac7e64e0bec8e65d4cea8b73aec2116a2264",
+          "lastSyncedAt": "2027-01-01T13:48:33.269Z"
         }
       ]
     },
