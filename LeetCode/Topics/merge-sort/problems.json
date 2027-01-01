@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "merge-sort",
+    "name": "Merge Sort",
+    "tagId": "61051"
+  },
+  "updatedAt": "2027-01-01T13:44:39.745Z",
+  "problems": [
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "LeetCode/0148-sort-list/",
+      "readmePath": "LeetCode/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0148-sort-list.cpp",
+          "path": "LeetCode/0148-sort-list/0148-sort-list.cpp",
+          "sha": "b1176236003950d409909b36ba8217140a831b48",
+          "lastSyncedAt": "2027-01-01T13:44:39.745Z"
+        }
+      ]
+    }
+  ]
+}
