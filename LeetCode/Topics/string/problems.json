@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T13:37:49.308Z",
+  "updatedAt": "2027-01-01T13:38:10.945Z",
   "problems": [
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "LeetCode/0242-valid-anagram/",
+      "readmePath": "LeetCode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0242-valid-anagram.cpp",
+          "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.cpp",
+          "sha": "faeec6e59b024aa2d2fe4af3e8a9d65f7b0c9d63",
+          "lastSyncedAt": "2027-01-01T13:38:10.945Z"
+        }
+      ]
+    },
     {
       "frontendId": "1154",
       "title": "Day of the Year",
