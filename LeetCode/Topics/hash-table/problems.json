@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T13:50:57.458Z",
+  "updatedAt": "2027-01-01T13:52:56.408Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "LeetCode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "2438bb2bb64a963aea72e88e797b30a505b089fc",
           "lastSyncedAt": "2027-01-01T13:47:34.707Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "LeetCode/0389-find-the-difference/",
+      "readmePath": "LeetCode/0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0389-find-the-difference.cpp",
+          "path": "LeetCode/0389-find-the-difference/0389-find-the-difference.cpp",
+          "sha": "1ebac82710e592f9e5411a1d2c797f301db597d8",
+          "lastSyncedAt": "2027-01-01T13:52:56.408Z"
         }
       ]
     },
