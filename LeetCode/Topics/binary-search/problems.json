@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-02T03:25:13.571Z",
+  "updatedAt": "2027-01-02T03:26:00.969Z",
   "problems": [
     {
       "frontendId": "4",
@@ -163,7 +163,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
           "path": "LeetCode/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "56768579b8ce11c20c7396c1b1030f1fc70bc5b0",
-          "lastSyncedAt": "2027-01-01T13:41:13.041Z"
+          "lastSyncedAt": "2027-01-02T03:26:00.969Z"
         }
       ]
     },
