@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-02T03:16:05.635Z",
+  "updatedAt": "2027-01-02T03:24:48.489Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0069-sqrtx.cpp",
           "path": "LeetCode/0069-sqrtx/0069-sqrtx.cpp",
           "sha": "01288449801745d59c56d676abe9ed34d270fa30",
-          "lastSyncedAt": "2027-01-01T13:39:37.139Z"
+          "lastSyncedAt": "2027-01-02T03:24:48.489Z"
         }
       ]
     },
