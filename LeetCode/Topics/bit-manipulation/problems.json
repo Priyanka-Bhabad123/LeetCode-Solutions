@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T13:54:22.781Z",
+  "updatedAt": "2027-01-02T03:25:46.938Z",
   "problems": [
     {
       "frontendId": "29",
@@ -63,7 +63,7 @@
           "filename": "0136-single-number.cpp",
           "path": "LeetCode/0136-single-number/0136-single-number.cpp",
           "sha": "a049ece24ceb4790da890547cb49df30aa7e1494",
-          "lastSyncedAt": "2027-01-01T13:40:54.115Z"
+          "lastSyncedAt": "2027-01-02T03:25:46.938Z"
         }
       ]
     },
