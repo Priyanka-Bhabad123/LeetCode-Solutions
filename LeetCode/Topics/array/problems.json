@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T03:26:14.790Z",
+  "updatedAt": "2027-01-02T03:26:31.572Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0014-longest-common-prefix.cpp",
           "path": "LeetCode/0014-longest-common-prefix/0014-longest-common-prefix.cpp",
           "sha": "43d6b0674fcffcf224f58617b83e21976edf13a6",
-          "lastSyncedAt": "2027-01-01T13:41:55.289Z"
+          "lastSyncedAt": "2027-01-02T03:26:31.572Z"
         }
       ]
     },
