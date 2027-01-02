@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-02T03:29:44.910Z",
+  "updatedAt": "2027-01-02T03:29:53.772Z",
   "problems": [
     {
       "frontendId": "1",
@@ -443,7 +443,7 @@
           "filename": "0697-degree-of-an-array.cpp",
           "path": "LeetCode/0697-degree-of-an-array/0697-degree-of-an-array.cpp",
           "sha": "4ad5f32d1b91737a865b25cc5e79010f236d5a3e",
-          "lastSyncedAt": "2027-01-01T13:47:12.504Z"
+          "lastSyncedAt": "2027-01-02T03:29:53.772Z"
         }
       ]
     },
