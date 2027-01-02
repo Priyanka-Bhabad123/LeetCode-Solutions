@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2027-01-02T03:28:38.463Z",
+  "updatedAt": "2027-01-02T03:28:42.263Z",
   "problems": [
     {
       "frontendId": "2",
@@ -143,7 +143,7 @@
           "filename": "0083-remove-duplicates-from-sorted-list.cpp",
           "path": "LeetCode/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.cpp",
           "sha": "a689b520ed9eccef59f368c962e586f223936339",
-          "lastSyncedAt": "2027-01-01T13:45:22.878Z"
+          "lastSyncedAt": "2027-01-02T03:28:42.263Z"
         }
       ]
     },
