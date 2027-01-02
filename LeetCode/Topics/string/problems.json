@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-02T03:15:18.359Z",
+  "updatedAt": "2027-01-02T03:15:36.187Z",
   "problems": [
     {
       "frontendId": "3",
@@ -263,7 +263,7 @@
           "filename": "0242-valid-anagram.cpp",
           "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "faeec6e59b024aa2d2fe4af3e8a9d65f7b0c9d63",
-          "lastSyncedAt": "2027-01-01T13:38:10.945Z"
+          "lastSyncedAt": "2027-01-02T03:15:36.187Z"
         }
       ]
     },
