@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T03:18:59.074Z",
+  "updatedAt": "2027-01-02T03:24:24.670Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "LeetCode/0136-single-number/0136-single-number.cpp",
           "sha": "a049ece24ceb4790da890547cb49df30aa7e1494",
           "lastSyncedAt": "2027-01-01T13:40:54.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "LeetCode/0152-maximum-product-subarray/",
+      "readmePath": "LeetCode/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0152-maximum-product-subarray.cpp",
+          "path": "LeetCode/0152-maximum-product-subarray/0152-maximum-product-subarray.cpp",
+          "sha": "0ebdc764b86cb11f4d6a7eecbd304e19afe5cf30",
+          "lastSyncedAt": "2027-01-02T03:24:24.670Z"
         }
       ]
     },
