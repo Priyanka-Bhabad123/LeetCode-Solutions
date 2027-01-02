@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2027-01-02T03:28:45.391Z",
+  "updatedAt": "2027-01-02T03:28:50.630Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0061-rotate-list.cpp",
           "path": "LeetCode/0061-rotate-list/0061-rotate-list.cpp",
           "sha": "a5f34ed5f90503898ce8a1c97760b21294d22ada",
-          "lastSyncedAt": "2027-01-01T13:45:38.376Z"
+          "lastSyncedAt": "2027-01-02T03:28:50.630Z"
         }
       ]
     },
