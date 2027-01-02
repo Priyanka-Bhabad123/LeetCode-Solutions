@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-02T03:27:54.830Z",
+  "updatedAt": "2027-01-02T03:28:00.963Z",
   "problems": [
     {
       "frontendId": "4",
@@ -43,7 +43,7 @@
           "filename": "0033-search-in-rotated-sorted-array.cpp",
           "path": "LeetCode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp",
           "sha": "92bfc858b8ca09cb91de1e696bd4680db6423b9e",
-          "lastSyncedAt": "2027-01-01T13:44:17.904Z"
+          "lastSyncedAt": "2027-01-02T03:28:00.963Z"
         }
       ]
     },
