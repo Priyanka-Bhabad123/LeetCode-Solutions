@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-02T03:26:59.069Z",
+  "updatedAt": "2027-01-02T03:27:28.923Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0160-intersection-of-two-linked-lists.cpp",
           "path": "LeetCode/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.cpp",
           "sha": "f44c465080403f6de895a59860ca52ea3024d79a",
-          "lastSyncedAt": "2027-01-01T13:43:31.862Z"
+          "lastSyncedAt": "2027-01-02T03:27:28.923Z"
         }
       ]
     },
