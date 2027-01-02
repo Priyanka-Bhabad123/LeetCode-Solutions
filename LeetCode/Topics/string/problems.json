@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-02T03:27:43.959Z",
+  "updatedAt": "2027-01-02T03:29:21.351Z",
   "problems": [
     {
       "frontendId": "3",
@@ -163,7 +163,7 @@
           "filename": "0022-generate-parentheses.cpp",
           "path": "LeetCode/0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "f2f67cf620bc7e950c4b9c585b3b6ff5c9d8daed",
-          "lastSyncedAt": "2027-01-01T13:46:27.180Z"
+          "lastSyncedAt": "2027-01-02T03:29:21.351Z"
         }
       ]
     },
