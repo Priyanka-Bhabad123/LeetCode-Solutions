@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T03:30:08.650Z",
+  "updatedAt": "2027-01-02T04:22:00.600Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0075-sort-colors.cpp",
           "path": "LeetCode/0075-sort-colors/0075-sort-colors.cpp",
           "sha": "6d1c6ad708467e94944414e06eee80b8a2d8d30d",
-          "lastSyncedAt": "2027-01-02T03:16:28.952Z"
+          "lastSyncedAt": "2027-01-02T04:22:00.600Z"
         }
       ]
     },
