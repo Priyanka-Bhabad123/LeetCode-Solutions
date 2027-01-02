@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-02T03:14:51.716Z",
+  "updatedAt": "2027-01-02T03:15:25.671Z",
   "problems": [
     {
       "frontendId": "15",
@@ -343,7 +343,7 @@
           "filename": "0977-squares-of-a-sorted-array.cpp",
           "path": "LeetCode/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "5c8b168c2ee9d0617bf326c91e6c1084fa4199c9",
-          "lastSyncedAt": "2027-01-01T13:37:59.833Z"
+          "lastSyncedAt": "2027-01-02T03:15:25.671Z"
         }
       ]
     },
