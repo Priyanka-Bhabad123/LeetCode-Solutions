@@ -5,7 +5,7 @@
     "name": "Knuth–Morris–Pratt Algorithm",
     "tagId": "122018"
   },
-  "updatedAt": "2027-01-01T13:42:08.552Z",
+  "updatedAt": "2027-01-02T03:26:41.393Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "path": "LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "45c3be068e16f025dd9f1367f584f92fa19339dd",
-          "lastSyncedAt": "2027-01-01T13:42:08.552Z"
+          "lastSyncedAt": "2027-01-02T03:26:41.393Z"
         }
       ]
     }
