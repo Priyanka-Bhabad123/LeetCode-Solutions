@@ -5,7 +5,7 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2027-01-01T13:44:39.745Z",
+  "updatedAt": "2027-01-02T03:28:12.673Z",
   "problems": [
     {
       "frontendId": "148",
@@ -23,7 +23,7 @@
           "filename": "0148-sort-list.cpp",
           "path": "LeetCode/0148-sort-list/0148-sort-list.cpp",
           "sha": "b1176236003950d409909b36ba8217140a831b48",
-          "lastSyncedAt": "2027-01-01T13:44:39.745Z"
+          "lastSyncedAt": "2027-01-02T03:28:12.673Z"
         }
       ]
     }
